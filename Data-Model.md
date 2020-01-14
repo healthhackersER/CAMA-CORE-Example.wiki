@@ -33,6 +33,6 @@ https://smarthealthit.org/an-app-platform-for-healthcare/about/
 
 http://wiki.hl7.de/index.php?title=FHIR
 
-> **From FelixG**: 
+> **From @GundlackFelixDEV**: 
 >     We should just start. If we have an control layer (API) then we can add a HL7 functionality and adaption later. To do it right now might be too much to handle and slows us down from bringing functionality to the user in form of modules.
 > The HL7 will be relevant for the exchange of data within clinical systems. Patient --> Data --> Clinic --> Data --> Patient. This is an interface challenge.
