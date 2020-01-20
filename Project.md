@@ -19,4 +19,4 @@ Overview: [Here](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
 **Target**: Oboading Challanges - Introduce new and existing community members to the CAMA development environment (_e.g. HowTo's, Examples_)
 
 ## [General - Requirements [???]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/1)
-**Target**: Environment to gather new content and redirect issue to a fitting project after target and goals are clarified (_e.g. open questions, new ideas)
+**Target**: Environment to gather new content and redirect issue to a fitting project after target and goals are clarified (_e.g. open questions, new ideas, new requirements with unknown related project_)
