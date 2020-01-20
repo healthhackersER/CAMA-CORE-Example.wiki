@@ -1,5 +1,5 @@
 
-# Project Structure / Projects
+# Projects
 
 Overview: [Here](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
 
