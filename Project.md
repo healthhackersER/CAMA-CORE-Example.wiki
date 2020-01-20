@@ -10,10 +10,10 @@ Overview: [Here](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
 **Target**: Interface, backend related. (_e.g. Models, Services, Controllers_)
 
 ## [Frontend [FE]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/2)
-**Target**: User interface and user experience realted(_e.g. Components, Screens, Views_)
+**Target**: User interface and user experience realted (_e.g. Components, Screens, Views_)
 
 ## [Authentication [AUTH]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/4)
-**Target**: Authentication and account related(_e.g. Login, Session key handling_)
+**Target**: Authentication and account related (_e.g. Login, Session key handling_)
 
 ## [Onboarding](https://github.com/healthhackersER/CAMA-CORE-Example/projects/6)
 **Target**: Oboading Challanges - Introduce new and existing community members to the CAMA development environment (_e.g. HowTo's, Examples_)
