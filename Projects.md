@@ -2,6 +2,11 @@
 # Projects
 
 [Project Boards: [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
+## Feature Boards
+| TAG | Title | Description|
+| :---: | :--- | :--- |
+| [APP-MM] | [Module Manager[APP-MM]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/8) | **Target**: Manage CAMA Modules - Implementation of the **CAMA module Bazar**.|
+| [APP-DS] | [Document Store[DS]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/7) | **Target**: Document manager module - Implementation of the **CAMA Document Store**.|
 
 ## Core
 | TAG | Title | Description|
