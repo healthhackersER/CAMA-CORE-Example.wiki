@@ -13,7 +13,7 @@
 | :---: | :--- | :--- |
 | [DB] | [Database [DB]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/5) | **Target**: Database related. (_e.g. Database, Fileaccess_)|
 |[BE]| [Backend [BE]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/3) | **Target**: Interface, backend related. (_e.g. Models, Services, Controllers_) |
-|[FE]|[Frontend [FE]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/2)|**Target**: User interface and user experience realted (_e.g. Components, Screens, Views_)|
+|[FE]|[UI/UX | Frontend [FE]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/2)|**Target**: User interface and user experience realted (_e.g. Components, Screens, Views_)|
 |[AUTH]|[Authentication [AUTH]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/4)|**Target**: Authentication and account related (_e.g. Login, Session key handling_)|
 
 ## General
