@@ -6,7 +6,7 @@
 | TAG | Title | Description|
 | :---: | :--- | :--- |
 | [APP-MM] | [Module Manager[APP-MM]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/8) | **Target**: Manage CAMA Modules - Implementation of the **CAMA Module Bazar**.|
-| [APP-DS] | [Document Store[DS]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/7) | **Target**: Document manager module - Implementation of the **CAMA Document Store**.|
+| [APP-DS] | [Document Store[APP-DS]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/7) | **Target**: Document manager module - Implementation of the **CAMA Document Store**.|
 
 ## Core
 | TAG | Title | Description|
@@ -20,5 +20,5 @@
 | TAG | Title | Description|
 | :---: | :--- | :--- |
 | *NONE* | [Onboarding](https://github.com/healthhackersER/CAMA-CORE-Example/projects/6) | **Target**: Oboading Challanges - Introduce new and existing community members to the CAMA development environment (_e.g. HowTo's, Examples_) |
-|*NONE*|[General - Requirements [???]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/1)|**Target**: Environment to gather new content and redirect issue to a fitting project after target and goals are clarified (_e.g. open questions, new ideas, new requirements with unknown related project_)|
+|[???] [ORGA]|[General - Requirements [???]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/1)|**Target**: Environment to gather new content and redirect issue to a fitting project after target and goals are clarified (_e.g. open questions, new ideas, new requirements with unknown related project_)|
 
