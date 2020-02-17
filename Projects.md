@@ -1,7 +1,7 @@
 
 # Projects
 
-Overview: [Here](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
+[Project Boards: [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
 
 ### [Database [DB]](https://github.com/healthhackersER/CAMA-CORE-Example/projects/5)
 **Target**: Database related. (_e.g. Database, Fileaccess_)
