@@ -9,3 +9,12 @@
 - Download **NodeJS** from https://nodejs.org/en/download/ and install it
 
 - Download **VSCode** from https://code.visualstudio.com/ and install it
+
+### Clone the repository
+
+- Open Visual Studio Code
+
+- Got to the Terminal View:
+
+
+
