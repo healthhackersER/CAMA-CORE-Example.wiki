@@ -42,7 +42,7 @@
 
 **Proposal** Something like “Notfallpass” on the iPhone In emergency situation it is the most important thing that my trusted contacts are getting the documents!
 
-## Q6: How can I move or delete the documents?
+### Q6: How can I move or delete the documents?
 - How can I change categories?
 - What if I need another category?
 - What if I stored a document in a wrong category?
