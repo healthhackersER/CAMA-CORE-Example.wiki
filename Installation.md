@@ -16,5 +16,24 @@
 
 - Got to the Terminal View:
 
+![VSCode Terminal](https://raw.githubusercontent.com/healthhackersER/CAMA-CORE-Example/develop/docs/images/installation_vscode_terminal.PNG)
 
+- Open a new console by clicking on `+`
 
+- Use `cd` command to go to the directory you want the code to stay in, e.g. `cd C:/git`
+
+- Run `git clone --branch develop https://github.com/healthhackersER/CAMA-CORE-Example.git`
+
+### Open the repo and install dependencies
+
+- In VSCode go to "File" > "Open Folder" > Select the `CAMA-CORE-Example` folder from e.g. `C:/git/CAMA-CORE-Example`
+
+- Open a new Terminal window
+
+![VSCode Terminal](https://raw.githubusercontent.com/healthhackersER/CAMA-CORE-Example/develop/docs/images/installation_vscode_terminal.PNG)
+
+- Run `npm install` inside the terminal - takes a while (~20 min)
+
+### Run the app for the first time
+
+- Run `npm run web` inside the terminal 
