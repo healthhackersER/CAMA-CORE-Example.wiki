@@ -10,8 +10,12 @@ Welcome to the CAMA-CORE-Example wiki!
 
 [Detailed Guide](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Installation)
 
-# [Data Model [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Data-Model)
+# Hacksprints
 
-# [Projects [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)
+[see Hacksprints Dokumentation [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints)
 
-[See Project Boards [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
+# Technology
+## [Data Model [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Data-Model)
+
+# Backlog | WorkInProgress
+## [Projects [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)
