@@ -1,12 +1,11 @@
-Welcome to the CAMA-CORE-Example wiki!
-This page should give you an introduction to dive into the project.
-
+# Welcome to the CAMA-CORE-Example wiki!
+This page gives you an introduction to dive into the project.  
 It provides following information:
 
-1. See what is going on [**Backlog | WorkInProgress**]
-1. Get started with Coding [**Getting Started**]
-1. Information about the way we work togheter [**Hacksprints**]
-1. What technology we use [**Technology**]
+1. Current acitivites, goals and targets [**Backlog | WorkInProgress**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki#backlog--workinprogress)
+1. HowTo dive into development [**Getting Started**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#getting-started)
+1. How we work togheter [**Hacksprints**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#hacksprints)
+1. The technology we are using [**Technology**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#technology)
 
 # Backlog | WorkInProgress
 You want to checkout what is going on?
