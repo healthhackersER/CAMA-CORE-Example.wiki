@@ -9,15 +9,26 @@
 | | | |20min| Session Slot #2| |2h |Challange Slot #1|
 | | | |20min| Session Slot #3| | | |
 
-# Under Construction ...
-<sub>Will be updated till 21th of March</sub>
+# Checkout [**Anytime**]
+Before you go ...  
+Please leave us some feedback in the Slack ...  
+
+   - How close did we get to your **Definiton of Awesome**?
+   - Will you join again?
+   - We want to do better ... always ... What can we enhance?
+
+---
+
+# Welcome
+_Checkout the [[Welcome]]() section for details_
 
 # Mini Bacamp
-@TODO: Description of Mini Barcamp
+_Checkout the [[Mini Barcamp]]() section for details_
 
 # Open Challenge Space
-@TODO: Description of Open Challange Space
+_Checkout the [[Open Callenge Space]]() section for details_
 
-# Checkout [**Anytime**]
-  - Goodby
-  - Feedback
+
+
+# Under Construction ...
+<sub>Will be updated till 21th of March</sub>
