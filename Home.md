@@ -31,6 +31,3 @@ You want to start coding?
 # Hacksprints
 
 [see Hacksprints Dokumentation [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints)
-
-# Technology
-## [Data Model [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Data-Model)
