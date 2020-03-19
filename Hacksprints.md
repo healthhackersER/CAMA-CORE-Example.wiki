@@ -5,21 +5,23 @@
 ![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Hacksprint_Concept.png?raw=true)
 
 ## Agenda
-|10:00|Welcome| |10:30 |Mini Barcamp | | 13:00 | Open Challange Space |
+|10:00|Welcome| |10:30 |Mini Barcamp | | 13:00 | Open Challenge Space |
 | -: | :------ | :--: | -: | :------ | :--: |  -: | :------ |
 | |Introduction| |40min|Checkin| | 40m| Checking|
 | |Expectation| |20min|Session Slot #1| |2h|Challange Slot #1 |
 | | | |20min| Session Slot #2| |2h |Challange Slot #1|
 | | | |20min| Session Slot #3| | | |
 
-Checkout [**Anytime**]
+### Checkout [**Anytime**]
   - Goodby
   - Feedback
 
-## Here you will see a description of 
-* the format of the event
-* what we are trying to achieve
-* how you can contribute 
-* what you can learn
+### Welcome
+@TODO: Descrition of Welcome
 
+### Mini Bacamp
+@TODO: Description of Mini Barcamp
+
+### Open Challenge Space
+@TODO: Description of Open Challange Space
 
