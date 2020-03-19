@@ -2,7 +2,7 @@
 <sub>Will be updated till 21th of March</sub>
 
 # Format
-![](__doc__/events/CAMA_Hacksprint_Concept.png)
+![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Hacksprint_Concept.png?raw=true)
 ---
 
 ## Here you will see a description of 
