@@ -10,7 +10,7 @@ It provides following information:
 1. How we work togheter [**Hacksprints**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#hacksprints)
 
 
-# Backlog | WorkInProgress
+# 1. Backlog | WorkInProgress
 You want to checkout what is going on?
 - _... checkout what is currently in development?_
 - _... checkout our current goals & targets?_
@@ -18,7 +18,7 @@ You want to checkout what is going on?
 ## [Projects [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)
 ## [Where do we want to go? The main challange! [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve) 
 
-# Getting Started
+# 2. Getting Started
 You want to start coding?
 - _... learn how to develop the CaMa Core?_
 - _... learn how to develop CaMa Modules?_
@@ -26,6 +26,6 @@ You want to start coding?
 
 [Detailed Guide](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Installation)
 
-# Hacksprints
+# 3. Hacksprints
 
 [see Hacksprints Dokumentation [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints)
