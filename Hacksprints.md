@@ -1,10 +1,7 @@
-# Under Construction ...
-<sub>Will be updated till 21th of March</sub>
-
-## Format
+# Format
 ![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Hacksprint_Concept.png?raw=true)
 
-## Agenda
+# Agenda
 |10:00|Welcome| |10:30 |Mini Barcamp | | 13:00 | Open Challenge Space |
 | -: | :------ | :--: | -: | :------ | :--: |  -: | :------ |
 | |Introduction| |40min|Checkin| | 40m| Checking|
@@ -12,16 +9,18 @@
 | | | |20min| Session Slot #2| |2h |Challange Slot #1|
 | | | |20min| Session Slot #3| | | |
 
-### Checkout [**Anytime**]
-  - Goodby
-  - Feedback
+# Under Construction ...
+<sub>Will be updated till 21th of March</sub>
 
-### Welcome
+## Welcome
 @TODO: Descrition of Welcome
 
-### Mini Bacamp
+## Mini Bacamp
 @TODO: Description of Mini Barcamp
 
-### Open Challenge Space
+## Open Challenge Space
 @TODO: Description of Open Challange Space
 
+## Checkout [**Anytime**]
+  - Goodby
+  - Feedback
