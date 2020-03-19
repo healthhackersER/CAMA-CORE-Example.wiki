@@ -8,8 +8,6 @@ It provides following information:
 1. Current acitivites, goals and targets [**Backlog | WorkInProgress**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki#backlog--workinprogress)
 1. HowTo dive into development [**Getting Started**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#getting-started)
 1. How we work togheter [**Hacksprints**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#hacksprints)
-1. The technology we are using [**Technology**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#technology)
-
 
 
 # Backlog | WorkInProgress
