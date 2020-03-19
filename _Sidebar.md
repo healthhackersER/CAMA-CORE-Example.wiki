@@ -8,6 +8,6 @@
 * Development
   * [Installation](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Installation)
   * [Project Boards](https://github.com/healthhackersER/CAMA-CORE-Example/projects)
-  * [Technical Documentation](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Technical-Docu)
+* [Technical Documentation](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Technical-Docu)
     * [Data Model](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Data-Model)
     * [Architecture](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Architecture)  
