@@ -13,7 +13,19 @@
 <sub>Will be updated till 21th of March</sub>
 
 ## Welcome
-@TODO: Descrition of Welcome
+<small>Lets introduce and Get2Know each other</small>  
+_We are curious 🤓 Who are you? What brings you to us? ..._
+* (About You)
+   * What is your name?
+   * How did find this event?
+   * What brings you here?
+* (Definition of Awesome) 
+   - What result would you like to have if the event was successful for you?
+* (Style) 
+   - How do you want to reach these results?
+* (Skill) 
+   - What skilset do you want to bring to action today?
+   - What skilset do you want to improve today?
 
 ## Mini Bacamp
 @TODO: Description of Mini Barcamp
