@@ -1,6 +1,9 @@
 # Under Construction ...
 <sub>Will be updated till 21th of March</sub>
 
+## Format
+![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Hacksprint_Concept.png?raw=true)
+
 ## Agenda
 |10:00|Welcome| |10:30 |Mini Barcamp | | 13:00 | Open Challange Space |
 | -: | :------ | :--: | -: | :------ | :--: |  -: | :------ |
@@ -12,10 +15,6 @@
 Checkout [**Anytime**]
   - Goodby
   - Feedback
-
-# Format
-![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Hacksprint_Concept.png?raw=true)
----
 
 ## Here you will see a description of 
 * the format of the event
