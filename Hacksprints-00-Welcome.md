@@ -1,4 +1,4 @@
-# Welcome
+# 🤹‍♂️ Welcome
 <small>Lets introduce and Get2Know each other</small>  
 _We are curious_ 🤓 _Who are you? What brings you to us? ..._
 ## (About You)
