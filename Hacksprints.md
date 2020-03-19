@@ -11,11 +11,13 @@
 
 # 👋 Checkout [**Anytime**]
 Before you go ...  
-Please leave us some feedback in the Slack ...  
+Please leave us some feedback ...  
 
    - How close did we get to your **Definiton of Awesome**?
    - Will you join again?
    - We want to do better ... always ... What can we enhance?
+
+@TODO: Link to Feedback Form
 
 ---
 
