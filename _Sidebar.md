@@ -13,3 +13,4 @@
 * [Mini Barcamp](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-01-MiniBarcamp)
 * [Open Challenge Space](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-02-Open-Challenge-Space)
 ---
+[Hackathon](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hackathons)
