@@ -1,1 +1,1 @@
-# Open Challenge Space
+# 🚀 Open Challenge Space
