@@ -1,6 +1,6 @@
 * [Home](https://github.com/healthhackersER/CAMA-CORE-Example/wiki)
 * [Projects](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)
-   * [Core Challanges](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve)
+   * [Challanges | Questions](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve)
 * [Hacksprints](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints)
   * [Welcome](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-00-Welcome)
   * [Mini Barcamp](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-01-MiniBarcamp)
