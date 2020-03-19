@@ -1,4 +1,7 @@
 # Welcome to the CAMA-CORE-Example wiki!
+
+![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Flyer.png?raw=true)
+
 This page gives you an introduction to dive into the project.  
 It provides following information:
 
@@ -7,7 +10,7 @@ It provides following information:
 1. How we work togheter [**Hacksprints**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#hacksprints)
 1. The technology we are using [**Technology**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#technology)
 
-![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Flyer.png?raw=true)
+
 
 # Backlog | WorkInProgress
 You want to checkout what is going on?
