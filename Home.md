@@ -7,6 +7,8 @@ It provides following information:
 1. How we work togheter [**Hacksprints**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#hacksprints)
 1. The technology we are using [**Technology**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Home/_edit#technology)
 
+![](https://github.com/healthhackersER/CAMA-CORE-Example/blob/develop/__doc__/events/CAMA_Flyer.png?raw=true)
+
 # Backlog | WorkInProgress
 You want to checkout what is going on?
 - _... checkout what is currently in development?_
