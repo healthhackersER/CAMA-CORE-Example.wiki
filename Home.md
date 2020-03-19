@@ -18,7 +18,7 @@ _... discover open challanges?_
 
 [**Projects [Here]**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)  
 
-[**The challange** [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve) 
+[**The challenge [Here]**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve) 
 
 # 2. Getting Started
 You want to start coding?  
