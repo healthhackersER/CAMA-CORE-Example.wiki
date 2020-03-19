@@ -2,7 +2,7 @@
 <sub>Will be updated till 21th of March</sub>
 
 # Format
-
+![](__doc__/events/CAMA_Hacksprint_Concept.png)
 ---
 
 ## Here you will see a description of 
