@@ -11,17 +11,19 @@ It provides following information:
 
 
 # 1. Backlog | WorkInProgress
-You want to checkout what is going on?
-- _... checkout what is currently in development?_
-- _... checkout our current goals & targets?_
-- _... discover open challanges?_
-## [Projects [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)
-## [Where do we want to go? The main challange! [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve) 
+You want to checkout what is going on?  
+_... checkout what is currently in development?_  
+_... checkout our current goals & targets?_  
+_... discover open challanges?_  
+
+[**Projects [Here]**](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Projects)  
+
+[**The challange** [Here]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Questions-to-solve) 
 
 # 2. Getting Started
-You want to start coding?
-- _... learn how to develop the CaMa Core?_  
-- _... learn how to develop CaMa Modules?_  
+You want to start coding?  
+_... learn how to develop the **CaMa Core**?_  
+_... learn how to develop **CaMa Modules**?_   
 
 [See Readme [Here]](https://github.com/healthhackersER/CAMA-CORE-Example#cama-core)
 
