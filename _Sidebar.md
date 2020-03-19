@@ -1,4 +1,4 @@
-# [Hacksprints](#Hacksprints)
+# [Hacksprints](/Hacksprints#format)
 ## Welcome
 ## Mini Barcamp
 ## Open Challange Space
