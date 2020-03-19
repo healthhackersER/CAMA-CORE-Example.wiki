@@ -23,9 +23,7 @@ You want to start coding?
 - _... learn how to develop the CaMa Core?_  
 - _... learn how to develop CaMa Modules?_  
 
-[See Readme [Here]](https://github.com/healthhackersER/CAMA-CORE-Example#cama-core) for a simple guide
-
-[Detailed Guide](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Installation)
+[See Readme [Here]](https://github.com/healthhackersER/CAMA-CORE-Example#cama-core)
 
 # 3. Hacksprints
 
