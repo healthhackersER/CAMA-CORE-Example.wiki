@@ -22,10 +22,10 @@ Please leave us some feedback ...
 ---
 
 # 🤹‍♂️ Welcome
-_Checkout the [[Welcome]]() section for details_
+_Checkout the [[Welcome]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-00-Welcome) section for details_
 
 # 🍸 Mini Bacamp
-_Checkout the [[Mini Barcamp]]() section for details_
+_Checkout the [[Mini Barcamp]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-01-MiniBarcamp) section for details_
 
 # 🚀 Open Challenge Space
-_Checkout the [[Open Callenge Space]]() section for details_
+_Checkout the [[Open Callenge Space]](https://github.com/healthhackersER/CAMA-CORE-Example/wiki/Hacksprints-02-Open-Challenge-Space) section for details_
