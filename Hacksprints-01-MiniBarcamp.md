@@ -1,7 +1,6 @@
 # 🍸 Mini Barcamp
-The session document will be posted within the Hacksprint Slack Channel in our Healthhackers Slack.
+The session document will be posted within the Hacksprint Slack Channel in our Healthhackers Slack [Join Here](https://join.slack.com/t/healthhackerserlangen/shared_invite/zt-8201v6wl-~I94ZV4vVJ3auVtyQdOEMQ).
 There you will find a detailed description about the procedure. 
-We will give you an introduction once the Mini Bacamp starts.
 
 ## Agenda
 1. Introduction into the Mini Barcamp Concept
