@@ -9,6 +9,8 @@
 | | | |20min| Session Slot #2| |2h |Challange Slot #1|
 | | | |20min| Session Slot #3| | | |
 
+- At 9:55 we will send a link to our digital meeting palce in our Healthhackers Slack Workspace [Join Here](https://join.slack.com/t/healthhackerserlangen/shared_invite/zt-8201v6wl-~I94ZV4vVJ3auVtyQdOEMQ). Look for the current hacksprint channel or ask [@Felix Gundlack](https://healthhackerserlangen.slack.com/archives/DQ9FTJBU2) or [@Christan Schulz](https://healthhackerserlangen.slack.com/archives/DQNDPKNSF) if you have questions.
+
 # 👋 Checkout [**Anytime**]
 Before you go ...  
 Please leave us some feedback ...  
