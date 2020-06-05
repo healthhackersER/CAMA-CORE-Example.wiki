@@ -21,6 +21,7 @@ Run the application and wait till you see eather your emulator popping up or the
 > The process takes some time and memory to build and load everything required. 
 > (Surface Pro 6 - i7-8650U CPU @ 1,9GHz - 8,00 GB Memory - Running the emulator takes more than 5min).  
 > **Make sure you have enough memmory**.
+> Debugging on an real device, attached via USB is much faster!
 
 ## Success
 Your environment is loaded successfull once:
