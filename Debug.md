@@ -26,9 +26,13 @@ Run the application and wait till you see eather your emulator popping up or the
 ## Success
 Your environment is loaded successfull once:
 1. **Packager** is loaded. The NodeJS window displays a welcome message.
-2. **Chrome Debugging Tab** is openend
-3. **Emulator** Window is openend | not opening if device is connected via USB.
-4. **Application loaded** on device
+
+**Emulator**  
+2. **Emulator** Window is openend and device displayed  
+3. **Chrome Debugging Tab** is openend  
+
+**USB Debugging**  
+4. **Application loaded** on device  
 
 Dont close the NodeJS Window. You can change the code and hit the "r" button to reload the application. 
 If you want to attach VSCode to the packager no other debuger should be attached. Close the Chrome Debuging Tab to debug in VSCode.
