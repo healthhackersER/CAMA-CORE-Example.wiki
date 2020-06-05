@@ -6,6 +6,12 @@ If not ... Good luck!
 
 In this HowTo I will present the way you can debug Android devices, attached via USB and connecting VSCode to the packager. This enables you to place Breakpoints, display local and class variables and execute walkthroughs to debug your code insted of fishing for issues based on logging or prints.
 
+It should be as simple as
+
+1. Run Android  
+   ```npm run android```
+2. Run `Attach to packager` in VSCode debugging cofinguration.
+
 # Step 1 - Run Android
 Run the application and wait till you see eather your emulator popping up or the application on your device connected via USB. If you connect your device via USB make sure you have the developers option on an you allow the connection between your developer machine and your android device.
 
