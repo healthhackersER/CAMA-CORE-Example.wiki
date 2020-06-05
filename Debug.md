@@ -88,5 +88,5 @@ Es wurde eine Verbindung zwischen dem Proxy (Paketerstellungs-Manager) und der R
 Die Verbindung zwischen Proxy (Paketerstellungs-Manager) und React Native-Anwendung wurde getrennt. Es wird in Kürze versucht, die Verbindung erneut herzustellen...
 Debuggen nicht möglich. Es ist bereits ein anderer Debugger mit dem Paketerstellungs-Manager verbunden. Schließen Sie ihn, bevor Sie erneut versuchen, ein Debugging mit VSCode durchzuführen. (error code 505)
 ```
-Look out for the chrom tab which had been opened on startup with the `run android` command and close it. Then try to attach again.
+Look out for the **Chrome Debugging Tab** which had been opened on startup with the `run android` command and close it. Then try to attach again.
 
