@@ -12,15 +12,16 @@ Run the application and wait till you see eather your emulator popping up or the
 **Command:**
 `npm run android`
 
-The process takes some time and memory to build and load everything required.
-(Surface Pro 6 - i7-8650U CPU @ 1,9GHz - 8,00 GB Memory - Running the emulator takes more than 5min). Make sure you have enough memmory.
+> The process takes some time and memory to build and load everything required. 
+> (Surface Pro 6 - i7-8650U CPU @ 1,9GHz - 8,00 GB Memory - Running the emulator takes more than 5min).  
+> **Make sure you have enough memmory**.
 
 ## Success
 Your environment is loaded successfull once:
 1. **Packager** is loaded. The NodeJS window displays a welcome message.
-2. Chrome Debugging Tab is openend
-3. Emulator Window is openend | not if device is connected via USB.
-4. Application loaded on device
+2. **Chrome Debugging Tab** is openend
+3. **Emulator** Window is openend | not opening if device is connected via USB.
+4. ** Application loaded** on device
 
 Dont close the NodeJS Window. You can change the code and hit the "r" button to reload the application. 
 If you want to attach VSCode to the packager no other debuger should be attached. Close the Chrome Debuging Tab to debug in VSCode.
