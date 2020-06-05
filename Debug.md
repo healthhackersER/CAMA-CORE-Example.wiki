@@ -21,7 +21,7 @@ Your environment is loaded successfull once:
 1. **Packager** is loaded. The NodeJS window displays a welcome message.
 2. **Chrome Debugging Tab** is openend
 3. **Emulator** Window is openend | not opening if device is connected via USB.
-4. ** Application loaded** on device
+4. **Application loaded** on device
 
 Dont close the NodeJS Window. You can change the code and hit the "r" button to reload the application. 
 If you want to attach VSCode to the packager no other debuger should be attached. Close the Chrome Debuging Tab to debug in VSCode.
@@ -64,8 +64,11 @@ If you want to attach VSCode to the packager no other debuger should be attached
 To reload the app press "r"
 To open developer menu press "d"
 ```
+
 # Step 2 - Attach VSCode to Packager
-In Visual Studio Navigate to the Debug Tab. From the drop down menu pick the option `Attach to the packager` and click on the play butten.
+**Prerequisite**: [React-Native-Tools Extansion](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native) installed.
+
+Navigate to the Debug Tab in VSCode. From the drop down menu pick the option `Attach to the packager` and click on the play butten.
 
 You are connected if you see this message:
 ```
@@ -74,9 +77,9 @@ Es wurde eine Verbindung zwischen dem Proxy (Paketerstellungs-Manager) und der R
 ```
 # Step 3 - Start Debugging
 Add a breakpoint to some functions and reload the application.
-You can reload the application by opening the NodeJS Screen and pressing "r". Once the code is executed VSStudio will stop and you can inspect your variables or walk trough the functions.
+You can reload the application by opening the NodeJS Screen and pressing "r". Once the code is executed VSStudio will stop and you can inspect your variables or walk trough the functions. A detailed tutorial on Debugging with VSCode can be found [here](https://code.visualstudio.com/Docs/editor/debugging).
 
-## Debuggen nicht möglich
+## 🤮 Debuggen nicht möglich
 
 ### Bereits ein Debugger mit dem Paketerstellungs-Manager verbunden
 ```
